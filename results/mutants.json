@@ -1,0 +1,14 @@
+{
+  "rows": 273,
+  "wrong_rows": {
+    "unsigned_multiply": 144,
+    "accumulator_not_restarted": 240,
+    "no_rounding": 192,
+    "no_high_saturation": 121,
+    "relu_ignored": 68,
+    "bias_dropped": 200,
+    "drain_one_cycle_early": 144,
+    "gap_counted_as_beat": 203,
+    "pool_unsigned_compare": 33
+  }
+}

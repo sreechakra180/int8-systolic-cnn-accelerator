@@ -1,0 +1,9 @@
+{
+  "total_area_um2": 592552,
+  "one_pe_um2": 4926,
+  "pe_array_share": 0.532,
+  "setup_slack_ns_at_100MHz": 0.84,
+  "hold_slack_ns": 0.32,
+  "fmax_mhz_ideal_wires": 109,
+  "peak_gmac_per_s_at_100MHz": 6.4
+}

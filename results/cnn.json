@@ -1,0 +1,10 @@
+{
+  "images": 360,
+  "result_rows_compared": 43920,
+  "mismatches": 0,
+  "accuracy_float": 0.9861,
+  "accuracy_int8_model": 0.9861,
+  "accuracy_rtl": 0.9861,
+  "cycles_per_image": 754,
+  "multiplier_utilization": 0.491
+}

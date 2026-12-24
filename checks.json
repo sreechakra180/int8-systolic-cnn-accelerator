@@ -1,0 +1,7 @@
+[
+  {"name": "lint", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py lint"},
+  {"name": "random_regression", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py random"},
+  {"name": "cnn_inference", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py cnn"},
+  {"name": "mutants", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py mutants"},
+  {"name": "synth_sta", "env": "docker:ece-hdl", "cmd": "python3 scripts/verify.py synth"}
+]

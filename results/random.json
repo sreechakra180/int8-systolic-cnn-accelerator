@@ -1,0 +1,15 @@
+{
+  "icarus": {
+    "result_rows": 1439,
+    "mismatches": 0
+  },
+  "verilator": {
+    "result_rows": 1439,
+    "mismatches": 0
+  },
+  "coverage": {
+    "saturated_high": 1288,
+    "saturated_low": 625,
+    "zero": 2454
+  }
+}
